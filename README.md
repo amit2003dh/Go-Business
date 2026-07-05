@@ -2,6 +2,9 @@
 
 A web-based referral partner dashboard for tracking referrals, service summaries, earnings, and generating referral links.
 
+## Live Deploy
+https://go-business-navy.vercel.app/
+
 ## Tech Stack
 - Frontend Framework: React (v19)
 - Build Tool: Vite
